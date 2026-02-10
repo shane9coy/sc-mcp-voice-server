@@ -76,7 +76,7 @@ Annual cost with local-first strategy: **$0–18/year**.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/mcp-voice-server.git
+git clone https://github.com/shane9coy/sc-mcp-voice-server.git
 cd mcp-voice-server
 
 # 2. Install dependencies
