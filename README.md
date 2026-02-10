@@ -1,3 +1,6 @@
+<img width="1154" height="752" alt="image (5)" src="https://github.com/user-attachments/assets/a3103237-ba69-4b48-93d5-34b58a4d4fa3" />
+
+
 # 🎤 MCP Voice Server
 
 **Free, local-first voice for AI coding agents.** Talk to Claude Code, KiloCode, Codex, or any MCP-compatible CLI — powered by Whisper + Kokoro running on your machine. No API keys required. No cloud. No cost.
